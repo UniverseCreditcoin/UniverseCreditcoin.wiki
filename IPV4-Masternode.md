@@ -1,6 +1,6 @@
 Welcome to the UniverseCreditcoin wiki!
 
-                            HOW TO RUN A UNIVERSECREDITCOIN MASTERNODE ON A VPS WITH IPV4
+                    HOW TO RUN A UNIVERSECREDITCOIN MASTERNODE ON A VPS WITH IPV4
 
                 Controller wallet installation and configurations. Ubuntu 18.04 - Ubuntu 20.04
 
