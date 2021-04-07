@@ -4,7 +4,7 @@
                             
  **  UNIVERSECREDITCOIN HAVE FULL SUPPORT FOR MULTIMASTERNODE MODE ON IPV6 NETWORK (or mixed mode). DUE THE FACT THAT THIS CONFIGURATION REQUARE A HIGH LEVEL KNOLEDGE ABOUT IPV6 NETWORK, WE NOT PROVIDE SUPPORT FOR MULTIMASTERNODE MODE. ASK YOUR SISTEM ADMINISTRATOR TO ASSIST YOU  **                     
 
-                Controller wallet installation and configurations. Ubuntu 18.04 (recomanded) - Ubuntu 20.04 
+              Controller wallet installation and configurations. Ubuntu 18.04 (recomanded) - Ubuntu 20.04 
 
  Create a Masternode on Controller wallet. (The Controller wallet reside ONLY on your personal PC or Laptop. It is started
 by running universecredit-qt file. Make a backup of wallet.dat, masternode.conf and universecredit.conf for each masternode, after masternode has been launched.) We RECCOMAND ONLY this configurations as follow.
@@ -73,7 +73,7 @@ The rpc username and userpassword have to be the same on both Controller wallet 
 Close the Controller wallet and open it again to load the new configuration file.(restart wallet)
 
 
-                   VPS Remote wallet installation and configurations. Ubuntu 18.04 - Ubuntu 20.04 VPS
+             VPS Remote wallet installation and configurations. Ubuntu 18.04 - Ubuntu 20.04 VPS
 
 
 Step 1: Log in to your VPS via SSH from main computer: (If your Main computer have not install by default ssh, then run command as root:
