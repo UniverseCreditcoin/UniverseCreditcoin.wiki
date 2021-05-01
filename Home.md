@@ -1,4 +1,3 @@
-Welcome to the UniverseCreditcoin wiki!
+******Welcome to the UniverseCreditcoin wiki!******
 
-     DO NOT INVEST MORE THEN YOU CAN AFFORD TO LOOSE !! 
-If you DON'T understand what stock market/crypto currencies are, take a regular job, wake-up at six o'clock, listen James Last's ,,Morgens Um Sieben,, go to work and wait THE RETIREMENT DAY. For you it is not an other way.
+******Please exercise extreme caution while investing like in any other cryptocurrency. It is no guaranty to have HUGE earnings especialy due extremly volatility nature of any cryptocurrency (coin, crypto). Trading is risky. If you planning to trade crypto please consult a financial adviser first. BUT If you DON'T understand what stock market/crypto currencies are, take a regular job, wake-up at six o'clock, listen James Last's ,,Morgens Um Sieben,, go to work and wait THE RETIREMENT DAY. For you it is not an other way.  DO NOT INVEST MORE THAN YOU CAN AFFORD TO LOOSE !!******
