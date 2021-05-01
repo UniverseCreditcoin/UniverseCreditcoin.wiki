@@ -1,7 +1,9 @@
 **The amount of CRD collateral for MN will be:**
 
 2000 CRD up to block 21000
+
 2500 CRD up to block 36000
+
 3500 CRD up to block 51000
 4500 CRD up to block 66000
 5500 CRD up to block 77000
