@@ -1,5 +1,5 @@
 
-******Rewards : Masternode 95% & Staking 5%******
+********Rewards : Masternode 70% & Staking 30%********
 
 **0.09 CRD up to block 21000**
  
